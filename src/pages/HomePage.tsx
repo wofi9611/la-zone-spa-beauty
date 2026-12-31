@@ -138,7 +138,9 @@ export const HomePage: React.FC = () => {
             Sala Al Jadida · Sanctuaire 100% Femme
           </div>
           <h1 className="hero__title">
-            L’art du <em>bien-être</em>, élevé au rang de rituel
+            L’art du <em>bien-être</em>,
+            <br />
+            élevé au rang de rituel
           </h1>
           <p className="hero__subtitle">
             À l’abri du rythme du quotidien, La Zone SPA &amp; Beauty vous ouvre les portes d’une
