@@ -1207,6 +1207,10 @@ if (fs.existsSync(DIST_DIR)) {
 }
 
 const PORT = Number(process.env.PORT || 3001);
-app.listen(PORT, () => {
-  console.log(`La Zone SPA & Beauty API démarrée sur http://localhost:${PORT}`);
-});
+if (!process.env.VERCEL) {
+  app.listen(PORT, () => {
+    console.log(`La Zone SPA & Beauty API démarrée sur http://localhost:${PORT}`);
+  });
+}
+
+export default app;

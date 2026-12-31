@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url';
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const ROOT_DIR = path.resolve(__dirname, '..');
-const DATA_DIR = path.join(ROOT_DIR, 'data');
+const DATA_DIR = process.env.VERCEL ? '/tmp/lazonespa-data' : path.join(ROOT_DIR, 'data');
 const DB_PATH = path.join(DATA_DIR, 'lazonespa.db');
 const SEED_PATH = path.join(__dirname, 'real-seed-data.json');
 

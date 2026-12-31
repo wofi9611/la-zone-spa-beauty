@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "/api/index.js" },
+    { "source": "/((?!images/|assets/|api/).*)", "destination": "/index.html" }
+  ]
+}
