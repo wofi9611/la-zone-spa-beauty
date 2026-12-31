@@ -157,6 +157,11 @@
   color: var(--champagne);
 }
 
+.hero__hyphen {
+  display: inline-block;
+  transform: translateY(-0.06em);
+}
+
 .hero__subtitle {
   font-size: clamp(1rem, 1.4vw, 1.15rem);
   font-weight: 300;

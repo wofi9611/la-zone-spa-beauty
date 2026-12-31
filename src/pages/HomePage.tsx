@@ -138,7 +138,7 @@ export const HomePage: React.FC = () => {
             Sala Al Jadida · Sanctuaire 100% Femme
           </div>
           <h1 className="hero__title">
-            L’art du <em>bien-être</em>,
+            L’art du <em>bien<span className="hero__hyphen">-</span>être</em>,
             <br />
             élevé au rang de rituel
           </h1>
