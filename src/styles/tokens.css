@@ -1,0 +1,78 @@
+/* ============================================================================
+   La Zone SPA & Beauty — Design System Tokens
+   Palette : Beige Champagne · Blanc Ivoire · Taupe · Brun Chocolat · Or Discret
+   ============================================================================ */
+
+:root {
+  /* Palette principale */
+  --ivory: #faf7f2;
+  --ivory-soft: #f5efe6;
+  --champagne: #ede4d6;
+  --champagne-deep: #e2d5c1;
+  --sand: #d8c8b0;
+  --taupe-light: #b9a999;
+  --taupe: #8c7a69;
+  --taupe-dark: #6b5a4b;
+  --chocolate-soft: #433229;
+  --chocolate: #2e211b;
+  --espresso: #211712;
+
+  /* Touches dorées très discrètes */
+  --gold: #b49257;
+  --gold-light: #c8ab75;
+  --gold-pale: rgba(180, 146, 87, 0.16);
+  --gold-hairline: rgba(180, 146, 87, 0.34);
+
+  /* Statuts sémantiques doux (cohérents avec la charte luxe) */
+  --sage: #5c7059;
+  --sage-bg: #eef2ed;
+  --amber: #9b6c30;
+  --amber-bg: #f8f1e6;
+  --rose: #8f4742;
+  --rose-bg: #f8edec;
+
+  /* Surfaces & bordures */
+  --surface: #fffdf9;
+  --surface-glass: rgba(250, 247, 242, 0.88);
+  --border: rgba(140, 122, 105, 0.2);
+  --border-strong: rgba(140, 122, 105, 0.38);
+  --border-light: rgba(255, 253, 249, 0.16);
+
+  /* Typographies */
+  --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-body: 'Jost', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Échelle typographique fluide */
+  --text-xs: 0.72rem;
+  --text-sm: 0.84rem;
+  --text-base: 0.96rem;
+  --text-md: 1.08rem;
+  --text-lg: clamp(1.22rem, 1.8vw, 1.45rem);
+  --text-xl: clamp(1.7rem, 2.8vw, 2.35rem);
+  --text-2xl: clamp(2.15rem, 3.8vw, 3.25rem);
+  --text-hero: clamp(2.85rem, 6.2vw, 5.4rem);
+
+  /* Espacements & rayons */
+  --container-max: 1320px;
+  --container-pad: clamp(1.25rem, 4vw, 3.25rem);
+  --section-gap: clamp(4.5rem, 9vw, 8rem);
+  --nav-height: 78px;
+
+  --radius-none: 0px;
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 14px;
+  --radius-pill: 999px;
+
+  /* Ombres subtiles et raffinées */
+  --shadow-subtle: 0 4px 20px rgba(46, 33, 27, 0.045);
+  --shadow-card: 0 12px 36px rgba(46, 33, 27, 0.065);
+  --shadow-elevated: 0 24px 60px rgba(33, 23, 18, 0.14);
+
+  /* Transitions */
+  --ease-lux: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-fast: 220ms var(--ease-lux);
+  --t-base: 420ms var(--ease-lux);
+  --t-slow: 780ms var(--ease-lux);
+}
